@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZI_PRC_INS_STEPSTART",
+      "ZR_PRC_PROCESSEDOBJECT",
+      "ZR_PRC_PROCESSEDSTEP",
+      "T100"
+    ]
+  }
+}

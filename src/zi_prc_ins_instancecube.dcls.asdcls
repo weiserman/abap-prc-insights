@@ -1,0 +1,6 @@
+@EndUserText.label: 'PRC Insights: Process Instance Cube'
+@MappingRole: true
+define role ZI_PRC_INS_INSTANCECUBE {
+  grant select on ZI_PRC_INS_InstanceCube
+    where inheriting conditions from entity ZI_PRC_INS_Instance;
+}

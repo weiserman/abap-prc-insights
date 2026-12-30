@@ -1,0 +1,6 @@
+@EndUserText.label: 'DCL for ZI_PRC_INS_StepCube'
+@MappingRole: true
+define role ZI_PRC_INS_StepCube {
+  grant select on ZI_PRC_INS_StepCube
+    where inheriting conditions from entity ZI_PRC_INS_Step;
+}

@@ -1,0 +1,7 @@
+@EndUserText.label: 'DCL for ZI_PRC_INS_RunCube'
+@MappingRole: true
+// Same check as the run of the core: display authorization for the application
+define role ZI_PRC_INS_RunCube {
+  grant select on ZI_PRC_INS_RunCube
+    where inheriting conditions from entity ZR_PRC_RunTP;
+}

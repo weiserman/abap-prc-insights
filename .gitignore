@@ -1,0 +1,10 @@
+# working files, not part of the repository
+/*.jpg
+docs/demo-data/
+# UI5 working copies: the deployed apps are the *.wapa.* files in src/
+/ovp/
+/alp_inst/
+/alp_step/
+/alp_run/
+node_modules/
+dist/

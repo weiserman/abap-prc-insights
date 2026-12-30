@@ -1,0 +1,6 @@
+@EndUserText.label: 'PRC Insights: Processing Center Overview'
+@MappingRole: true
+define role ZC_PRC_INS_INSTANCEOVERVIEW {
+  grant select on ZC_PRC_INS_InstanceOverview
+    where inheriting conditions from entity ZI_PRC_INS_InstanceCube;
+}

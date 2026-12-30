@@ -1,0 +1,6 @@
+@EndUserText.label: 'PRC Insights: Process Instance - Basic'
+@MappingRole: true
+define role ZI_PRC_INS_INSTANCE {
+  grant select on ZI_PRC_INS_Instance
+    where inheriting conditions from entity ZR_PRC_ProcessedObject;
+}

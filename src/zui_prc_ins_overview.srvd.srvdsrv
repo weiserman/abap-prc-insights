@@ -1,0 +1,7 @@
+@EndUserText.label: 'PRC Insights: Processing Center Overview'
+define service ZUI_PRC_INS_OVERVIEW {
+  expose ZC_PRC_INS_InstanceOverview  as InstanceOverview;
+  expose ZC_PRC_INS_AttentionInstance as AttentionInstance;
+  expose ZC_PRC_INS_StepOverview      as StepOverview;
+  expose ZC_PRC_INS_RunOverview       as RunOverview;
+}

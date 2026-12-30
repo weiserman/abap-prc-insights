@@ -1,0 +1,7 @@
+@EndUserText.label: 'DCL for ZI_PRC_INS_Step'
+@MappingRole: true
+// Same check as the processed object of the core: display authorization for the process
+define role ZI_PRC_INS_Step {
+  grant select on ZI_PRC_INS_Step
+    where inheriting conditions from entity ZR_PRC_ProcessedObject;
+}
